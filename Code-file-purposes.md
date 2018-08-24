@@ -19,3 +19,8 @@ HighScoreController: Controls displaying and collecting high score data.
 MenuController:  The menu controller handles the drawing and user interactions from the menus in the game. These include the main menu, game menu and the settings menu.
 
 UtilityFunctions: This includes a number of utility methods for drawing and interacting with the Mouse.
+
+
+## DEPRECATED FILES
+
+----
