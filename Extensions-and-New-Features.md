@@ -1,6 +1,7 @@
 # Extensions Ideas
 * The feature to have different kinds of ship pieces to represent different nations or factions. 
 * The size of the grid changes with each difficulty setting, easy being smallest and hard being largest. 
+* AI Difficulty levels, with high level AI performing grid determination and easy AI performing clustered attacks.
 
 
 
