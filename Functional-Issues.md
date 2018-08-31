@@ -8,3 +8,4 @@
 **Placing ships on the grid in the preparation stage doesn't work all to well as:**
 *  The buttons don't really work except for the reset button
 *  The coordinates of the mouse mustn't be registering properly as ships don't go where the mouse is clicked  
+*  Dragging ships onto the field will only ever move your smallest ship.
