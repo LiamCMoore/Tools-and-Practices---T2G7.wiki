@@ -1,9 +1,9 @@
 # Extensions Ideas
-
-
-
-
+* The feature to have different kinds of ship pieces to represent different nations or factions. 
+* The size of the grid changes with each difficulty setting, easy being smallest and hard being largest. 
 
 
 
 # New Features 
+* A versus mode where two users can go against each other rather than just one user versing the AI all the time. 
+* A music feature that allows the user to select different tracks to listen to while playing the game. 
