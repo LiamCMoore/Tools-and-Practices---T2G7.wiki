@@ -1,15 +1,15 @@
 **Functions that don’t have any documentation:**
 
 * In GameController.vb file: PlayHitsSequences() and PlayMissSequences() functions. These functions have parameters that will need to be included in the documentation.
-* In GameResources.vb  file: 
-      * Functions without prameters: ShowLoadingScreen(), PlaySwinGameIntro(), FreeFonts(), FreeImages(), FreeSounds(), FreeMusic() and FreeResources().
-      * Functions with parameters that will need to be included in doucmentation: ShowMessage(), EndLoadingScreen(), NewFont(), NewImage(), NewTransparentColourImage(), NewSound() and NewMusic().
+* In GameResources.vb  file:
+* * Functions without prameters: ShowLoadingScreen(), PlaySwinGameIntro(), FreeFonts(), FreeImages(), FreeSounds(), FreeMusic() and FreeResources().
+* * Functions with parameters that will need to be included in doucmentation: ShowMessage(), EndLoadingScreen(), NewFont(), NewImage(), NewTransparentColourImage(), NewSound() and NewMusic().
 * In UtilityFunctions.vb  file: 
-      * Functions without prameters: UpdateAnimations(), DrawAnimations() and DrawAnimationSequence().
-      * Functions with parameters that will need to be included in doucmentation: AddExplosion(), AddSplash() and AddAnimation().
+* * Functions without prameters: UpdateAnimations(), DrawAnimations() and DrawAnimationSequence().
+* * Functions with parameters that will need to be included in doucmentation: AddExplosion(), AddSplash() and AddAnimation().
 * In Player.vb file:
-      * Functions without ‘returns’: RandomizeDeployment().
-      * Functions with ‘returns’ that will need to be included in documentation: IsDestroyed(), Hits() and Score().
+* * Functions without ‘returns’: RandomizeDeployment().
+* * Functions with ‘returns’ that will need to be included in documentation: IsDestroyed(), Hits() and Score().
 * In Ship.vb file: Hit() and IsDestroyed() functions.
 
 **Functions that have incomplete documentation:**
