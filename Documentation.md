@@ -11,7 +11,7 @@
 * Functions without ‘returns’: RandomizeDeployment().
 * Functions with ‘returns’ that will need to be included in documentation: IsDestroyed(), Hits() and Score().
 * In Ship.vb file: Hit() and IsDestroyed() functions.
-* Functions that have incomplete documentation:
+**Functions that have incomplete documentation:**
 * In HighScoreController.vb file: HandleHighScoreInput() function has ‘summary’ documentation however is missing ‘remarks’.
 * In BattleShipsGame.vb file: AddPlayerDeployed() function has ‘summary’ documentation however is missing parameter description.
 * In Player.vb file: EnemyGrid(), PlayerGrid() and ReadyToDeploy() functions have ‘summary’ documentation however are missing ‘returns’.
