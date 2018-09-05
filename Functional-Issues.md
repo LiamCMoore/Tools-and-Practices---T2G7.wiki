@@ -3,6 +3,9 @@
 * Hitting and missing targets. 
 * All sound effects are on point. e.g. There is splash sound when there is a miss 
 
+**The menu:**
+* The Setup menu is working correctly.
+* The player is taken to the correct screens when the Play, Scores and Quit buttons are clicked.
 
 # What Doesn't Work
 **Placing ships on the grid in the preparation stage doesn't work all to well as:**
@@ -11,6 +14,4 @@
 *  Dragging ships onto the field will only ever move your smallest ship.
 
 **The menu:**
-* The Setup menu is working correctly.
-* The player is taken to the correct screens when the Play, Scores and Quit buttons are clicked.
 * The menu buttons are not shown in the game setup, game play and high score screens.
