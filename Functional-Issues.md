@@ -10,5 +10,5 @@
 *  The coordinates of the mouse mustn't be registering properly as ships don't go where the mouse is clicked  
 *  Dragging ships onto the field will only ever move your smallest ship.
 
-**The main menu does not always work correctly:**
-* The menu is not shown in the game setup, game play and high score screen.
+**The menu does not always work correctly:**
+* The menu buttons are not shown in the game setup, game play and high score screen.
