@@ -2,8 +2,8 @@
 
 * In GameController.vb file: PlayHitsSequences() and PlayMissSequences() functions. These functions have parameters that will need to be included in the documentation.
 * In GameResources.vb  file: 
-* Functions without prameters: ShowLoadingScreen(), PlaySwinGameIntro(), FreeFonts(), FreeImages(), * FreeSounds(), FreeMusic() and FreeResources().
-* Functions with parameters that will need to be included in doucmentation: ShowMessage(), * EndLoadingScreen(), NewFont(), NewImage(), NewTransparentColourImage(), NewSound() and NewMusic().
+* Functions without prameters: ShowLoadingScreen(), PlaySwinGameIntro(), FreeFonts(), FreeImages(), FreeSounds(), FreeMusic() and FreeResources().
+* Functions with parameters that will need to be included in doucmentation: ShowMessage(), EndLoadingScreen(), NewFont(), NewImage(), NewTransparentColourImage(), NewSound() and NewMusic().
 * In UtilityFunctions.vb  file: 
 * Functions without prameters: UpdateAnimations(), DrawAnimations() and DrawAnimationSequence().
 * Functions with parameters that will need to be included in doucmentation: AddExplosion(), AddSplash() and AddAnimation().
@@ -20,4 +20,4 @@
 * In Ship.vb file: Deployed() function has ‘summary’ documentation however is missing parameter descriptions.
 * In Tile.vb file: Shoot() function has ‘summary’ documentation however is missing ‘returns’.
 
-**All other functions have complete documentation that is easy to understand. Included in the current documentation are descriptions for each parameter in a function.
+**All other functions have complete documentation that is easy to understand. Included in the current documentation are descriptions for each parameter in a function.**
