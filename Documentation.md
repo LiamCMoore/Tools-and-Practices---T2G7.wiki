@@ -6,7 +6,7 @@
 * * Functions with parameters that will need to be included in doucmentation: ShowMessage() and EndLoadingScreen().
 * In UtilityFunctions.vb  file: 
 * * Functions without prameters: UpdateAnimations(), DrawAnimations() and DrawAnimationSequence().
-* * Functions with parameters that will need to be included in doucmentation: AddExplosion(), AddSplash() and AddAnimation().
+* * Function with parameters that will need to be included in doucmentation: AddAnimation().
 * In Player.vb file:
 * * Functions without ‘returns’: RandomizeDeployment().
 * * Functions with ‘returns’ that will need to be included in documentation: IsDestroyed(), Hits() and Score().
