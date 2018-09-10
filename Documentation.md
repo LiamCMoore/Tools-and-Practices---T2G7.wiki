@@ -10,7 +10,7 @@
 * In Player.vb file:
 * * Functions without ‘returns’: RandomizeDeployment().
 * * Objects with ‘returns’ that will need to be included in documentation: IsDestroyed, Hits and Score.
-* In Ship.vb file: Hit and IsDestroyed objects.
+* In Ship.vb file: Hit() function and IsDestroyed object.
 
 **Functions that have incomplete documentation:**
 * In HighScoreController.vb file: HandleHighScoreInput() function has ‘summary’ documentation however is missing ‘remarks’.
