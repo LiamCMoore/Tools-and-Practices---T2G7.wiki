@@ -1,4 +1,4 @@
-**Functions that don’t have any documentation:**
+**Functions/objects that don’t have any documentation:**
 
 * In GameController.vb file: PlayHitSequence() and PlayMissSequence() functions. These functions have parameters that will need to be included in the documentation.
 * In GameResources.vb  file:
