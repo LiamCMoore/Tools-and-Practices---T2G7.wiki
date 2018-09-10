@@ -3,7 +3,7 @@
 * In GameController.vb file: PlayHitSequence() and PlayMissSequence() functions. These functions have parameters that will need to be included in the documentation.
 * In GameResources.vb  file:
 * * Functions without prameters: ShowLoadingScreen(), PlaySwinGameIntro(), FreeFonts(), FreeImages(), FreeSounds(), FreeMusic() and FreeResources().
-* * Functions with parameters that will need to be included in doucmentation: ShowMessage(), EndLoadingScreen(), NewFont(), NewImage(), NewTransparentColourImage(), NewSound() and NewMusic().
+* * Functions with parameters that will need to be included in doucmentation: ShowMessage() and EndLoadingScreen().
 * In UtilityFunctions.vb  file: 
 * * Functions without prameters: UpdateAnimations(), DrawAnimations() and DrawAnimationSequence().
 * * Functions with parameters that will need to be included in doucmentation: AddExplosion(), AddSplash() and AddAnimation().
