@@ -1,4 +1,4 @@
-**Functions that don’t have any documentation:**
+**Functions and objects that don’t have any documentation:**
 
 * In GameController.vb file: PlayHitSequence() and PlayMissSequence() functions. These functions have parameters that will need to be included in the documentation.
 * In GameResources.vb  file:
@@ -9,7 +9,7 @@
 * * Function with parameters that will need to be included in doucmentation: AddAnimation().
 * In Player.vb file:
 * * Functions without ‘returns’: RandomizeDeployment().
-* * Functions with ‘returns’ that will need to be included in documentation: IsDestroyed(), Hits() and Score().
+* * Objects with ‘returns’ that will need to be included in documentation: IsDestroyed(), Hits() and Score().
 * In Ship.vb file: Hit() and IsDestroyed() functions.
 
 **Functions that have incomplete documentation:**
