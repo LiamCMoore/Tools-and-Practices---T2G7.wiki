@@ -26,6 +26,5 @@
 # Files that have commented out code that will need to be uncommented and tested
 * DeploymentController.vb file in DrawDeployment() function. 
 * GameController.vb file in StartGame() and EndGame() functions.
-* GameResources.vb file in ShowMessage() function.
 * MenuController.vb file in DrawMainMenu(), DrawGameMenu(), DrawSettings() and DrawButtons()
 * UtilityFunctions.vb file in DrawCustomField() and EndGame() functions.
