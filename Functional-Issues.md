@@ -24,4 +24,8 @@
 * * AddAnimation() function is missing explosion code.
 
 # Files that have commented out code that will need to be uncommented and tested
-* UtilityFunctions.vb file in DrawCustomField() and EndGame() functions.
+
+* **Uncommenting some of the line caused error and uncomming other line did not cause an error and did not cause a noticeable change to functionality, these line of code need to be investigated further because they may fix logic errors:** DeploymentController.vb file in DrawDeployment() function. 
+* **Uncommenting did not cause errors and did not cause a noticeable change to functionality, line of code needs to be investigated further to understand what it does:** GameController.vb file in StartGame() and EndGame() functions.
+* **Uncommenting did not cause an error and did not change resources loading screen functionality, line of code need to be investigated further to understand what it does:** GameResources.vb file in ShowMessage() function.
+* **Uncommenting caused an error, line of code needs to be investigated further to understand what it does:** UtilityFunctions.vb file in DrawCustomField() function.
