@@ -12,7 +12,7 @@
 *  The buttons don't really work except for the reset button
 *  The coordinates of the mouse mustn't be registering properly as ships don't go where the mouse is clicked  
 *  Dragging ships onto the field will only ever move your smallest ship.
-*  The 'FPS: (...' test in the bottom right of the screen is chopped off the screen/does not fit onto the screen. 
+*  The 'FPS: (...' text in the bottom right of the screen is chopped off the screen/does not fit onto the screen. 
 
 **The menu:**
 * The menu buttons are not shown in the game setup, game play and high score screens.
