@@ -24,5 +24,4 @@
 * * AddAnimation() function is missing explosion code.
 
 # Files that have commented out code that will need to be uncommented and tested
-* DeploymentController.vb file in DrawDeployment() function. 
 * UtilityFunctions.vb file in DrawCustomField() and EndGame() functions.
