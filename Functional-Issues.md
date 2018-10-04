@@ -14,7 +14,7 @@
 *  Dragging ships onto the field will only ever move your smallest ship.
 *  The 'FPS: (...' text in the bottom right of the screen is chopped off the screen/does not fit onto the screen. 
 
-* * Difficulty:* * 
+**Difficulty:**
 * The easy difficulty is non existent.
 * The default difficulty is hard when it should be medium.
 
