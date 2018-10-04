@@ -14,6 +14,10 @@
 *  Dragging ships onto the field will only ever move your smallest ship.
 *  The 'FPS: (...' text in the bottom right of the screen is chopped off the screen/does not fit onto the screen. 
 
+* * Difficulty:* * 
+* The easy difficulty is non existent.
+* The default difficulty is hard when it should be medium.
+
 **The menu:**
 * The menu buttons are not shown in the game setup, game play and high score screens.
 
